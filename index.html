@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal Documents | AutoServ</title>
+    <style>
+        :root {
+            --primary-color: #4361ee;
+            --secondary-color: #3a0ca3;
+            --accent-color: #f72585;
+            --text-color: #2b2d42;
+            --light-bg: #f8f9fa;
+            --card-shadow: 0 10px 20px rgba(0,0,0,0.08);
+            --hover-shadow: 0 15px 30px rgba(0,0,0,0.12);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: #f5f7fa;
+            background-image: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+        
+        .subtitle {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .document-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+        }
+        
+        .document-card {
+            background-color: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: var(--card-shadow);
+            width: calc(50% - 15px);
+            box-sizing: border-box;
+            transition: all 0.3s ease;
+            border-top: 5px solid var(--primary-color);
+        }
+        
+        .document-card:nth-child(2) {
+            border-top: 5px solid var(--accent-color);
+        }
+        
+        .document-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--hover-shadow);
+        }
+        
+        .document-card h2 {
+            margin-top: 0;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+            font-size: 1.6rem;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .document-card:nth-child(2) h2 {
+            color: var(--accent-color);
+        }
+        
+        .document-card h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background-color: var(--primary-color);
+        }
+        
+        .document-card:nth-child(2) h2::after {
+            background-color: var(--accent-color);
+        }
+        
+        .document-card p {
+            margin-bottom: 25px;
+            color: #555;
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+        
+        .language-options {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .language-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(67, 97, 238, 0.2);
+            flex: 1;
+            text-align: center;
+        }
+        
+        .document-card:nth-child(2) .language-btn {
+            background-color: var(--accent-color);
+            box-shadow: 0 4px 6px rgba(247, 37, 133, 0.2);
+        }
+        
+        .language-btn:hover {
+            background-color: var(--secondary-color);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 8px rgba(67, 97, 238, 0.3);
+        }
+        
+        .document-card:nth-child(2) .language-btn:hover {
+            background-color: #d81b7a;
+            box-shadow: 0 6px 8px rgba(247, 37, 133, 0.3);
+        }
+        
+        .icon {
+            margin-right: 8px;
+            font-size: 1.1em;
+        }
+        
+        @media (max-width: 768px) {
+            .document-card {
+                width: 100%;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .subtitle {
+                font-size: 1rem;
+            }
+        }
+        
+        footer {
+            margin-top: 60px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #7f8c8d;
+            padding-top: 30px;
+            border-top: 1px solid rgba(0,0,0,0.05);
+        }
+        
+        .company-name {
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Legal Documents</h1>
+            <p class="subtitle">Important information about how we handle your data and the terms governing the use of our services.</p>
+        </header>
+        
+        <div class="document-container">
+            <div class="document-card">
+                <h2>Privacy Policy</h2>
+                <p>Our Privacy Policy describes how we collect, use, and protect your personal information when you use our services. We are committed to ensuring the security and privacy of your data.</p>
+                <div class="language-options">
+                    <a href="privacy_policy.html" class="language-btn">
+                        <span class="icon">🇬🇧</span>English
+                    </a>
+                    <a href="privacy_policy_ar.html" class="language-btn">
+                        <span class="icon">🇸🇦</span>العربية
+                    </a>
+                </div>
+            </div>
+            
+            <div class="document-card">
+                <h2>Terms of Service</h2>
+                <p>Our Terms of Service outline the rules and guidelines for using our services, as well as your rights and responsibilities as a user. Please read these terms carefully.</p>
+                <div class="language-options">
+                    <a href="terms-of-service.html" class="language-btn">
+                        <span class="icon">🇬🇧</span>English
+                    </a>
+                    <a href="terms-of-service_ar.html" class="language-btn">
+                        <span class="icon">🇸🇦</span>العربية
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2025 <span class="company-name">Sarles Services Véhicules</span>. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
